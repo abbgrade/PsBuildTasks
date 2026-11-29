@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Added a shared PowerShell function design agent and requirements-review skill to `UpdateCopilot` distributions.
 - Added shared PowerShell function design guidance to `UpdateCopilot` distributions.
 - Added a shared PowerShell implementation agent and skill to `UpdateCopilot` distributions.
 
