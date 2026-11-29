@@ -9,12 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Added the shared version-bump skill to the local `PsBuildTasks` Copilot distribution.
 - Added a shared PowerShell function design agent and requirements-review skill to `UpdateCopilot` distributions.
 - Added shared PowerShell function design guidance to `UpdateCopilot` distributions.
 - Added a shared PowerShell implementation agent and skill to `UpdateCopilot` distributions.
 
 ### Changed
 
+- Refined shared function-design, error-handling, Pester failure-case, and changelog guidance distributed by `UpdateCopilot`.
 - Updated shared PowerShell guidance for clearer syntax, naming, parameter compatibility, paths, output, and error conventions.
 - Updated shared PowerShell function guidance with clearer validation, help, error-handling, and documentation conventions.
 - Updated shared Pester guidance for test structure, setup, cleanup, discovery skips, interactive test handling, verbose-output mocks, module-qualified mocks, and failure-path coverage.

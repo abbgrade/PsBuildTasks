@@ -16,6 +16,7 @@ applyTo: "**/*.Tests.ps1"
 - Test observable behavior through public commands. Mock external dependencies without bypassing the behavior under test.
 - Add focused cases for changed behavior and its failure paths, including parameter-set choices and caller-controlled errors when relevant.
 - Prefer the smallest set of tests covering distinct behavior. Reuse existing coverage and combine equivalent cases; avoid testing the same lifecycle through redundant mock layers or locking in unrelated pre-existing behavior.
+- Prioritize realistic or consequential failure cases; do not add tests solely for remote theoretical edge cases unless the contract or safety requires them.
 - Avoid refactoring unrelated tests solely for consistency.
 
 ## Test organization

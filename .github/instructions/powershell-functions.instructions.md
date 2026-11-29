@@ -7,6 +7,9 @@ applyTo: "**/*.ps1, **/*.psm1"
 ## Function design
 
 - Prefer simple, direct functions and existing cmdlets over defensive checks or intermediate variables that are not required by the contract.
+- Before adding a command for configuration or management, check whether existing commands or documented manual configuration already meet the requirement; add a new public command only when it provides a needed capability.
+- Share genuinely common operations, but keep caller-specific policy in the caller when a generic helper would otherwise need modes or extra parameters solely to reconcile different contracts.
+- Have a helper return the result its callers need, and call it directly rather than adding a pass-through wrapper. Avoid parameters for values the helper can derive from existing inputs.
 - Prefer PowerShell-native syntax and commands over .NET methods when they are shorter or clearer and preserve the required behavior.
 - Rely on output guarantees enforced by called commands instead of repeating type or count checks; handle missing output and errors when needed.
 - Prefer direct casts and simple truthiness checks when they meet the contract; add stricter validation only when invalid values must be rejected.
@@ -22,6 +25,7 @@ applyTo: "**/*.ps1, **/*.psm1"
 
 - Document behavior users need to know; omit boilerplate that merely repeats standard common-parameter behavior.
 - Avoid specifying `-ErrorAction` or using `throw` in functions. When a function cannot continue after a failure, report it with `Write-Error` without specifying `-ErrorAction`, then `return`. Use terminating errors only when an exceptional case requires them; consider errors that can accompany partial output.
+- Do not pass `-ErrorAction $ErrorActionPreference` to a command that already inherits that preference. Verify inheritance across relevant scopes and module boundaries before removing forwarding or relying on it; enforce termination when a contract requires a failure to stop further processing.
 
 ## Documentation
 

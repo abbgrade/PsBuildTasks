@@ -112,6 +112,7 @@ task UpdateCopilot {
         @{ Source = 'Copilot/agents/powershell-refactor.agent.md'; Target = '.github/agents/powershell-refactor.agent.md' }
         @{ Source = 'Copilot/agents/powershell-implementation.agent.md'; Target = '.github/agents/powershell-implementation.agent.md' }
         @{ Source = 'Copilot/agents/powershell-function-design.agent.md'; Target = '.github/agents/powershell-function-design.agent.md' }
+        @{ Source = 'Copilot/skills/bump-version/SKILL.md'; Target = '.github/skills/bump-version/SKILL.md' }
         @{ Source = 'Copilot/skills/powershell-function-design/SKILL.md'; Target = '.github/skills/powershell-function-design/SKILL.md' }
         @{ Source = 'Copilot/skills/requirements-review/SKILL.md'; Target = '.github/skills/requirements-review/SKILL.md' }
         @{ Source = 'Copilot/skills/powershell-implementation/SKILL.md'; Target = '.github/skills/powershell-implementation/SKILL.md' }
