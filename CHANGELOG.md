@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Added shared PowerShell function design guidance to `UpdateCopilot` distributions.
+
 ### Changed
 
 - Updated shared PowerShell guidance for clearer syntax, naming, parameter compatibility, paths, output, and error conventions.
