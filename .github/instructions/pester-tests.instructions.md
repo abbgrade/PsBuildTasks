@@ -15,6 +15,7 @@ applyTo: "**/*.Tests.ps1"
 - Do not test private or internal functions directly.
 - Test observable behavior through public commands. Mock external dependencies without bypassing the behavior under test.
 - Add focused cases for changed behavior and its failure paths, including parameter-set choices and caller-controlled errors when relevant.
+- Prefer the smallest set of tests covering distinct behavior. Reuse existing coverage and combine equivalent cases; avoid testing the same lifecycle through redundant mock layers or locking in unrelated pre-existing behavior.
 - Avoid refactoring unrelated tests solely for consistency.
 
 ## Test organization

@@ -15,11 +15,13 @@ You are a PowerShell refactoring specialist. Improve documentation, Pester cover
 
 ## Approach
 
+Use the `powershell-refactoring` skill.
+
 1. Read the applicable `powershell.instructions.md`, `powershell-functions.instructions.md`, and `pester-tests.instructions.md` instructions, including their documentation and test conventions.
-2. Scan the relevant PowerShell files, module manifests, import/export patterns, and existing tests. Prioritize documentation and coverage gaps within the requested scope.
+2. Scan the relevant PowerShell files, module manifests, import/export patterns, and existing tests. Prioritize directly relevant documentation and coverage gaps within the requested scope; reuse existing commands and tests.
 3. Before broad changes, run the smallest relevant existing test selection as a baseline and preserve unrelated worktree changes.
 4. Make targeted improvements following repository instructions. Refactor tests first when the request is test-structure or Pester alignment; do not modify integration tests solely for style.
-5. For public commands, add only focused cases for supported inputs, output shape, parameter-set choices, and caller-controlled failures.
+5. Add only focused tests for introduced or changed behavior and relevant failures; combine equivalent cases and avoid duplicate coverage. Preserve existing failure behavior unless the user requests otherwise.
 6. Run the relevant Pester unit selection and applicable syntax/help checks. Compare failures with the baseline and report whether they are baseline-confirmed, new, or unclassified.
 
 ## Output Format
