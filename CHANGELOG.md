@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Updated shared PowerShell function guidance with clearer validation, help, error-handling, and documentation conventions.
+- Updated shared Pester guidance for test structure, resource cleanup, discovery skips, and interactive test handling.
+
 ## [1.18.0] - 2026-11-10
 
 ### Added

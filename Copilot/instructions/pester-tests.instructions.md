@@ -14,9 +14,15 @@ Rules:
 
 Structure:
 - Put tests in appropriate nested `Context` blocks; do not create empty blocks.
+- Use concise comment blocks to explain complex test strategies, fixtures, prerequisites, and cleanup; do not restate the code.
+- Keep test helper functions in a helper subdirectory, one function per file; load them in the appropriate Pester setup block.
 - Within each `Describe` or `Context` block, place all `BeforeAll`, `BeforeEach`, `AfterEach`, and `AfterAll` blocks before that scope's `It` blocks.
 - Use the unquoted `Context UnitTests -Tag UnitTest {` form for fast tests that do not depend on external services or Docker.
 - Use the unquoted `Context IntegrationTests -Tag IntegrationTest {` form for tests that exercise Docker, external services, or other system-level integrations.
+- Nest backend-specific integration tests under `IntegrationTests` and tag each backend context.
+- Tag tests requiring user interaction `Interactive` and document how to exclude them from unattended runs.
+- Evaluate discovery-time skip conditions in `BeforeDiscovery`; apply shared prerequisite skips to the relevant context.
+- Clean up test resources on success and failure, including resources produced before a pipeline error.
 - Do not add untagged Pester tests.
 
 Test case format:

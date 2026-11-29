@@ -1,9 +1,17 @@
 ---
-description: "Use when writing or editing PowerShell functions. Covers function help and parameter documentation."
+description: "Use when writing or editing PowerShell functions. Covers function design, validation, and documentation."
 applyTo: "**/*.ps1, **/*.psm1"
 ---
-# PowerShell Function Documentation
+# PowerShell Function Guidelines
 
+- Prefer simple, direct functions and existing cmdlets over defensive checks or intermediate variables that are not required by the contract.
+- Prefer PowerShell-native syntax and commands over .NET methods when they are shorter or clearer and preserve the required behavior.
+- Rely on output guarantees enforced by called commands instead of repeating type or count checks; handle missing output and errors when needed.
+- Prefer direct casts and simple truthiness checks when they meet the contract; add stricter validation only when invalid values must be rejected.
+- Use parameter validation attributes for explicit input requirements, preferring built-in attributes when sufficient. Do not add domain-specific validation beyond the requested contract.
+- Use parameter sets for incompatible parameters; when a function also supports a parameterless invocation, make its default parameter set explicit. Use a `switch` on `$PSCmdlet.ParameterSetName` when it clarifies handling of distinct sets.
+- When explicit parameters and ambient configuration are alternatives, prefer explicitly supplied parameters unless the contract specifies another order.
+- Prefer returning a command pipeline directly when no further processing is needed. Let cmdlets report their own errors; do not add `-ErrorVariable` or catch blocks unless the function needs to handle the failure explicitly.
 - Document every function with comment-based help.
 - For PlatyPS-generated help, make the first `.LINK` in every public function's help the hosted command page URL (`https://<project-owner>.github.io/<project>/docs/<ExportedCommandName>.html`). Derive the project URL from repository/module metadata and use the actual exported command name, including any manifest `DefaultCommandPrefix`. PlatyPS uses this first link for the generated `online version` metadata; put Microsoft or other reference links in subsequent `.LINK` entries.
 - Document each parameter only at its declaration in the `param` block, using a concise comment immediately above that parameter. Do not repeat parameter descriptions in `.PARAMETER` comment-based-help sections or elsewhere in source.
@@ -14,3 +22,4 @@ applyTo: "**/*.ps1, **/*.psm1"
 - Search affected generated pages for unresolved `{{ Fill` or `{{ Add` placeholders before finishing. Do not overwrite or reformat unrelated generated pages.
 - Avoid `.LINK` entries unless the generated Markdown links have been verified as valid.
 - After any change to a public function, update the changelog to document the modification.
+- When a function cannot continue after a failure, report it with `Write-Error` without specifying `-ErrorAction`, then `return`. Avoid `-ErrorAction Stop` and `throw` in functions.
