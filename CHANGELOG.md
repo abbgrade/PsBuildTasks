@@ -11,7 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Updated shared PowerShell guidance for clearer syntax, naming, parameter compatibility, paths, output, and error conventions.
 - Updated shared PowerShell function guidance with clearer validation, help, error-handling, and documentation conventions.
-- Updated shared Pester guidance for test structure, setup, cleanup, discovery skips, and interactive test handling.
+- Updated shared Pester guidance for test structure, setup, cleanup, discovery skips, interactive test handling, verbose-output mocks, module-qualified mocks, and failure-path coverage.
+- Updated shared PowerShell refactoring guidance and agent workflow for baseline testing, focused unit coverage, mock patterns, and failure reporting.
 
 ## [1.18.0] - 2026-11-10
 
