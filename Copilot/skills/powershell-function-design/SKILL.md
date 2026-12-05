@@ -20,6 +20,7 @@ Use this workflow for design discussions and proposals involving PowerShell func
 - Before proposing a configuration-management command, consider whether an existing command or documented manual configuration is sufficient for the stated requirement.
 - Share common lookup or processing where it simplifies the design, but avoid general-purpose modes added only to combine callers with different policies. Preserve each caller's contract and keep policy-specific validation at the appropriate boundary.
 - Add a parameter only when callers need to control something they cannot derive from existing inputs, returned objects, or established defaults, or when a stated requirement explicitly calls for it.
+- When callers need a test or discovery command to use the same selection as another command, match the relevant parameters and their semantics.
 - Do not duplicate provider-specific settings in a generic command when the provider already has a suitable default.
 - Avoid passing metadata separately when the command can obtain it from an existing pipeline object.
 - Preserve existing defaults and behavior unless the requested design requires a change. State any intentional compatibility change explicitly.

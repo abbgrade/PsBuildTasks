@@ -22,6 +22,7 @@ applyTo: "**/*.Tests.ps1"
 ## Test organization
 
 - Put tests in appropriate nested `Context` blocks. Do not create empty blocks.
+- Use at most one `UnitTests` context per `Describe`; nest meaningfully named contexts within it when different fixtures or mock scopes are needed.
 - Use concise comment blocks to explain complex test strategies, fixtures, prerequisites, and cleanup. Do not restate the code.
 - Keep test helper functions in a helper subdirectory, one function per file, and load them in the appropriate Pester setup block.
 - Within each `Describe` or `Context` block, place all `BeforeAll`, `BeforeEach`, `AfterEach`, and `AfterAll` blocks before that scope's `It` blocks.

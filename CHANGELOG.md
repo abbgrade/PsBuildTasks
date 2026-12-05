@@ -9,19 +9,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Added the shared version-bump skill to the local `PsBuildTasks` Copilot distribution.
-- Added a shared PowerShell function design agent and requirements-review skill to `UpdateCopilot` distributions.
-- Added shared PowerShell function design guidance to `UpdateCopilot` distributions.
-- Added a shared PowerShell implementation agent and skill to `UpdateCopilot` distributions.
+- Added `skills/bump-version/SKILL.md` to the local `PsBuildTasks` Copilot distribution.
+- Added `powershell-function-design.agent.md` and `skills/requirements-review/SKILL.md` to `UpdateCopilot` distributions.
+- Added shared PowerShell function-design guidance in `powershell-functions.instructions.md` to `UpdateCopilot` distributions.
+- Added `powershell-implementation.agent.md` and `skills/powershell-implementation/SKILL.md` to `UpdateCopilot` distributions.
 
 ### Changed
 
-- Refined shared function-design, error-handling, Pester failure-case, and changelog guidance distributed by `UpdateCopilot`.
-- Updated shared PowerShell guidance for clearer syntax, naming, parameter compatibility, paths, output, and error conventions.
-- Updated shared PowerShell function guidance with clearer validation, help, error-handling, and documentation conventions.
-- Updated shared Pester guidance for test structure, setup, cleanup, discovery skips, interactive test handling, verbose-output mocks, module-qualified mocks, and failure-path coverage.
-- Updated shared PowerShell refactoring guidance and agent workflow for baseline testing, focused unit coverage, mock patterns, and failure reporting.
-- Refined shared guidance on focused tests, connection reuse, resource-creation failures, and explicit error handling.
+- Updated the shared `pester-tests`, `powershell-functions`, and `readme` instructions and the `powershell-function-design`, `powershell-implementation`, and `powershell-refactoring` skills to clarify test-context organization, provider handling, selection semantics, and concise README usage.
+- Updated `changelog.instructions.md` and `skills/bump-version/SKILL.md` to clarify release-branch changelog placement and distinguish changelog-only edits from version bumps.
+- Refined `powershell-functions.instructions.md`, `skills/powershell-function-design/SKILL.md`, `pester-tests.instructions.md`, and `changelog.instructions.md` with function-design, error-handling, Pester failure-case, and changelog guidance for `UpdateCopilot` distributions.
+- Updated `powershell.instructions.md` with clearer syntax, naming, parameter compatibility, paths, output, and error conventions.
+- Updated `powershell-functions.instructions.md` with clearer validation, help, error-handling, and documentation conventions.
+- Updated `pester-tests.instructions.md` with test structure, setup, cleanup, discovery skips, interactive-test handling, verbose-output and module-qualified mocks, and failure-path coverage.
+- Updated `skills/powershell-refactoring/SKILL.md` and `powershell-refactor.agent.md` for baseline testing, focused unit coverage, mock patterns, and failure reporting.
+- Refined `pester-tests.instructions.md` and `powershell-functions.instructions.md` to emphasize focused failure-path tests, reuse of existing connection commands, and explicit handling of resource-creation failures.
 
 ## [1.18.0] - 2026-11-10
 

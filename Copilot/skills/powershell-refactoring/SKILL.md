@@ -18,6 +18,7 @@ Use this workflow for PowerShell refactoring and related test or help updates. F
 
 - Treat a new or narrower parameter type or validation attribute as a potential breaking change. Inspect direct and pipeline callers and existing input shapes, including single values and arrays, before making an explicitly requested contract change.
 - Add only focused public-command tests for introduced or changed behavior and relevant failure paths. Reuse existing coverage and combine equivalent cases instead of duplicating tests across mock layers. For changed array input contracts, check each supported value and rejection of invalid elements; verify affected dependent public commands.
+- When simplifying tests, prioritize consequential behavior over repetitive assertions and exact diagnostic wording, while retaining distinct contract and failure-path coverage.
 - Keep signatures and runtime behavior unchanged for documentation-only or behavior-preserving refactoring. Follow the repository's help, naming, and Pester conventions.
 - Keep test arrangements focused: mock external dependencies, avoid passing `-Verbose` inside tests, and mock or assert verbose/diagnostic output according to the Pester instructions.
 

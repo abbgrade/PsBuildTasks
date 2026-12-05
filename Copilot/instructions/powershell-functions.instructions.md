@@ -9,6 +9,7 @@ applyTo: "**/*.ps1, **/*.psm1"
 - Prefer simple, direct functions and existing cmdlets over defensive checks or intermediate variables that are not required by the contract.
 - Before adding a command for configuration or management, check whether existing commands or documented manual configuration already meet the requirement; add a new public command only when it provides a needed capability.
 - Share genuinely common operations, but keep caller-specific policy in the caller when a generic helper would otherwise need modes or extra parameters solely to reconcile different contracts.
+- Handle providers uniformly when their behavior is the same; avoid separate branches solely for diagnostic wording.
 - Have a helper return the result its callers need, and call it directly rather than adding a pass-through wrapper. Avoid parameters for values the helper can derive from existing inputs.
 - Prefer PowerShell-native syntax and commands over .NET methods when they are shorter or clearer and preserve the required behavior.
 - Rely on output guarantees enforced by called commands instead of repeating type or count checks; handle missing output and errors when needed.
