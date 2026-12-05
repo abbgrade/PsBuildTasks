@@ -13,9 +13,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added `powershell-function-design.agent.md` and `skills/requirements-review/SKILL.md` to `UpdateCopilot` distributions.
 - Added shared PowerShell function-design guidance in `powershell-functions.instructions.md` to `UpdateCopilot` distributions.
 - Added `powershell-implementation.agent.md` and `skills/powershell-implementation/SKILL.md` to `UpdateCopilot` distributions.
+- Added `skills/design-review/SKILL.md` to `UpdateCopilot` distributions for reviewing designs against requirements, acceptance criteria, and agreed clarifications.
 
 ### Changed
 
+- Updated `skills/requirements-review/SKILL.md` to route design and implementation proposal reviews against existing requirements to `skills/design-review/SKILL.md`.
 - Updated the shared `pester-tests`, `powershell-functions`, and `readme` instructions and the `powershell-function-design`, `powershell-implementation`, and `powershell-refactoring` skills to clarify test-context organization, provider handling, selection semantics, and concise README usage.
 - Updated `changelog.instructions.md` and `skills/bump-version/SKILL.md` to clarify release-branch changelog placement and distinguish changelog-only edits from version bumps.
 - Refined `powershell-functions.instructions.md`, `skills/powershell-function-design/SKILL.md`, `pester-tests.instructions.md`, and `changelog.instructions.md` with function-design, error-handling, Pester failure-case, and changelog guidance for `UpdateCopilot` distributions.

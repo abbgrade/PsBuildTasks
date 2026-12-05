@@ -115,6 +115,7 @@ task UpdateCopilot {
         @{ Source = 'Copilot/skills/bump-version/SKILL.md'; Target = '.github/skills/bump-version/SKILL.md' }
         @{ Source = 'Copilot/skills/powershell-function-design/SKILL.md'; Target = '.github/skills/powershell-function-design/SKILL.md' }
         @{ Source = 'Copilot/skills/requirements-review/SKILL.md'; Target = '.github/skills/requirements-review/SKILL.md' }
+        @{ Source = 'Copilot/skills/design-review/SKILL.md'; Target = '.github/skills/design-review/SKILL.md' }
         @{ Source = 'Copilot/skills/powershell-implementation/SKILL.md'; Target = '.github/skills/powershell-implementation/SKILL.md' }
         @{ Source = 'Copilot/skills/powershell-refactoring/SKILL.md'; Target = '.github/skills/powershell-refactoring/SKILL.md' }
         @{ Source = 'Copilot/skills/psbuildtasks-skill/SKILL.md'; Target = '.github/skills/psbuildtasks-skill/SKILL.md' }

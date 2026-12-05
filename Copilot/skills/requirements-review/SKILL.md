@@ -1,16 +1,16 @@
 ---
 name: requirements-review
-description: 'Use when reviewing, critiquing, clarifying, or assessing requirement documents and proposals for correctness, completeness, ambiguity, compatibility, safety, and testability.'
+description: 'Use when reviewing, critiquing, clarifying, or assessing requirements documents for correctness, completeness, ambiguity, compatibility, safety, and testability.'
 argument-hint: 'Optional requirement or design document paths, issue context, and review scope'
 ---
 
 # Requirements Document Review
 
-Use this workflow for review-only tasks involving requirement documents, acceptance criteria, proposals, ADRs, or design documents. Do not implement code, change the repository, or rewrite the reviewed document unless the user separately requests changes.
+Use this workflow for review-only tasks focused on the requirements themselves: requirement documents, acceptance criteria, or proposed requirement changes. For reviewing a design or implementation proposal against existing requirements and agreed clarifications, use the `design-review` skill (`.github/skills/design-review/SKILL.md`) instead. Do not implement code, change the repository, or rewrite the reviewed document unless the user separately requests changes.
 
 ## 1. Establish scope
 
-- Read the requirement or design document named by the user.
+- Read the requirement document named by the user.
 - Read supporting documents referenced by the request or explicitly tagged in context.
 - Inspect applicable repository instructions, existing behavior, public command contracts, tests, and directly related documentation when those sources are needed to assess the requirement.
 - Distinguish the requested requirement from implementation proposals and from unrelated existing behavior.
