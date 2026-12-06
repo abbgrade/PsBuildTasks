@@ -9,6 +9,7 @@ argument-hint: "Optional new version, for example 1.18.0; defaults to the versio
 ## When to Use
 
 - The user asks to bump the version, prepare a release, or set a specific version such as `1.18.0`. The version is optional when the current branch name contains it.
+- Do not use this skill for changelog-only placement of notes into an existing version section; follow the changelog instructions and leave version metadata unchanged.
 
 ## Procedure
 

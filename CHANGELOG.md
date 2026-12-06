@@ -7,6 +7,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.19.0] - 2026-12-06
+
+### Added
+
+- Added the ADR authoring instruction to the repository's local Copilot customizations.
+- Added `skills/session-instruction-updates/SKILL.md` to the `UpdateCopilot` distributions.
+- Added `skills/bump-version/SKILL.md` to the local `PsBuildTasks` Copilot distribution.
+- Added `powershell-function-design.agent.md` and `skills/requirements-review/SKILL.md` to `UpdateCopilot` distributions.
+- Added shared PowerShell function-design guidance in `powershell-functions.instructions.md` to `UpdateCopilot` distributions.
+- Added `powershell-implementation.agent.md` and `skills/powershell-implementation/SKILL.md` to `UpdateCopilot` distributions.
+- Added `skills/design-review/SKILL.md` to `UpdateCopilot` distributions for reviewing designs against requirements, acceptance criteria, and agreed clarifications.
+
+### Changed
+
+- Updated changelog instructions to determine release-note placement from the current branch name.
+- Refreshed local Pester test guidance from the shared Copilot customizations.
+- Updated `skills/requirements-review/SKILL.md` to route design and implementation proposal reviews against existing requirements to `skills/design-review/SKILL.md`.
+- Updated the shared `pester-tests`, `powershell-functions`, and `readme` instructions and the `powershell-function-design`, `powershell-implementation`, and `powershell-refactoring` skills to clarify test-context organization, provider handling, selection semantics, and concise README usage.
+- Updated `changelog.instructions.md` and `skills/bump-version/SKILL.md` to clarify release-branch changelog placement and distinguish changelog-only edits from version bumps.
+- Refined `powershell-functions.instructions.md`, `skills/powershell-function-design/SKILL.md`, `pester-tests.instructions.md`, and `changelog.instructions.md` with function-design, error-handling, Pester failure-case, and changelog guidance for `UpdateCopilot` distributions.
+- Updated `powershell.instructions.md` with clearer syntax, naming, parameter compatibility, paths, output, and error conventions.
+- Updated `powershell-functions.instructions.md` with clearer validation, help, error-handling, and documentation conventions.
+- Updated `pester-tests.instructions.md` with test structure, setup, cleanup, discovery skips, interactive-test handling, verbose-output and module-qualified mocks, and failure-path coverage.
+- Updated `skills/powershell-refactoring/SKILL.md` and `powershell-refactor.agent.md` for baseline testing, focused unit coverage, mock patterns, and failure reporting.
+- Refined `pester-tests.instructions.md` and `powershell-functions.instructions.md` to emphasize focused failure-path tests, reuse of existing connection commands, and explicit handling of resource-creation failures.
+- Updated `skills/powershell-function-design/SKILL.md` to save repository design documents under `designs/` by default unless another location is specified.
+
 ## [1.18.0] - 2026-11-10
 
 ### Added
