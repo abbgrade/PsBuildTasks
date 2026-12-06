@@ -119,6 +119,7 @@ task UpdateCopilot {
         @{ Source = 'Copilot/skills/powershell-implementation/SKILL.md'; Target = '.github/skills/powershell-implementation/SKILL.md' }
         @{ Source = 'Copilot/skills/powershell-refactoring/SKILL.md'; Target = '.github/skills/powershell-refactoring/SKILL.md' }
         @{ Source = 'Copilot/skills/psbuildtasks-skill/SKILL.md'; Target = '.github/skills/psbuildtasks-skill/SKILL.md' }
+        @{ Source = 'Copilot/skills/session-instruction-updates/SKILL.md'; Target = '.github/skills/session-instruction-updates/SKILL.md' }
     )
     $projectRoot = Join-Path $PSScriptRoot '..'
 

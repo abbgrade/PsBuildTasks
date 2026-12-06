@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Added `skills/session-instruction-updates/SKILL.md` to the `UpdateCopilot` distributions.
 - Added `skills/bump-version/SKILL.md` to the local `PsBuildTasks` Copilot distribution.
 - Added `powershell-function-design.agent.md` and `skills/requirements-review/SKILL.md` to `UpdateCopilot` distributions.
 - Added shared PowerShell function-design guidance in `powershell-functions.instructions.md` to `UpdateCopilot` distributions.
