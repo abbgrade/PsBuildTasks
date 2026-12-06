@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Added the ADR authoring instruction to the repository's local Copilot customizations.
 - Added `skills/session-instruction-updates/SKILL.md` to the `UpdateCopilot` distributions.
 - Added `skills/bump-version/SKILL.md` to the local `PsBuildTasks` Copilot distribution.
 - Added `powershell-function-design.agent.md` and `skills/requirements-review/SKILL.md` to `UpdateCopilot` distributions.
@@ -18,6 +19,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Updated changelog instructions to determine release-note placement from the current branch name.
+- Refreshed local Pester test guidance from the shared Copilot customizations.
 - Updated `skills/requirements-review/SKILL.md` to route design and implementation proposal reviews against existing requirements to `skills/design-review/SKILL.md`.
 - Updated the shared `pester-tests`, `powershell-functions`, and `readme` instructions and the `powershell-function-design`, `powershell-implementation`, and `powershell-refactoring` skills to clarify test-context organization, provider handling, selection semantics, and concise README usage.
 - Updated `changelog.instructions.md` and `skills/bump-version/SKILL.md` to clarify release-branch changelog placement and distinguish changelog-only edits from version bumps.

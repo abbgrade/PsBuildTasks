@@ -37,6 +37,9 @@ applyTo: "**/*.Tests.ps1"
 - Evaluate discovery-time skip conditions in `BeforeDiscovery`, and apply shared prerequisite skips to the relevant context.
 - Do not use `Import-Module -Force` in test setup or test files.
 - Do not pass `-Verbose` in test files or test helpers. Leave verbose output to the user, for example with `Invoke-Pester -Verbose` or `$VerbosePreference`. Helpers and commands under test may emit `Write-Verbose` diagnostics.
+- When testing verbose or diagnostic output, mock `Write-Verbose` in the module under test and verify it with `Should -Invoke -ParameterFilter`; do not pass `-Verbose` to trigger it.
+- For module-qualified mocks, use `-ModuleName` consistently on `Mock`, `Should -Invoke`, and parameter filters.
+- Cover early returns and failure paths in focused cases, including that downstream operations remain uncalled.
 - Clean up test resources on success and failure, including resources produced before a pipeline error.
 
 ## Test case format
