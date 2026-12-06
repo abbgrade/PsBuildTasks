@@ -57,6 +57,7 @@ Use returned objects and existing context as the source of truth where possible.
 - Ask the user when unresolved choices materially affect API shape, compatibility, security, cost, or lifecycle. Otherwise state a narrow assumption and proceed.
 - Keep the design focused on the requested scope. Do not add adjacent cleanup, configurability, documentation sections, or tests without a direct reason.
 - In a design document, use function-by-function sections and include a concise rationale beside every proposed change.
+- When a user asks to create or persist a design for this repository, save it under `designs/` by default. Honor a user-specified location; use the session workspace for transient artifacts, not repository design documents.
 - Include acceptance criteria or focused tests only for behavior introduced or changed. Do not imply validation has occurred when the proposal is design-only.
 - If implementation is requested later, follow the repository's PowerShell refactoring, testing, help-generation, and changelog instructions in addition to this design guidance.
 

@@ -30,6 +30,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated `pester-tests.instructions.md` with test structure, setup, cleanup, discovery skips, interactive-test handling, verbose-output and module-qualified mocks, and failure-path coverage.
 - Updated `skills/powershell-refactoring/SKILL.md` and `powershell-refactor.agent.md` for baseline testing, focused unit coverage, mock patterns, and failure reporting.
 - Refined `pester-tests.instructions.md` and `powershell-functions.instructions.md` to emphasize focused failure-path tests, reuse of existing connection commands, and explicit handling of resource-creation failures.
+- Updated `skills/powershell-function-design/SKILL.md` to save repository design documents under `designs/` by default unless another location is specified.
 
 ## [1.18.0] - 2026-11-10
 
