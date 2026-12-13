@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Updated shared PowerShell guidance to keep each function in its own file.
 - Updated changelog instructions to determine release-note placement from the current branch name.
 - Refreshed local Pester test guidance from the shared Copilot customizations.
 - Updated `skills/requirements-review/SKILL.md` to route design and implementation proposal reviews against existing requirements to `skills/design-review/SKILL.md`.
