@@ -15,7 +15,6 @@ applyTo: '**/*.ps1, **/*.psm1'
 ## Naming and modules
 
 - Name functions with an approved PowerShell verb and a descriptive singular noun, such as `Get-Widget`.
-- Keep each function in its own file; add a new function in a new file rather than adding it to an existing function file.
 - For modules with `DefaultCommandPrefix` in the `.psd1` manifest, keep source `.ps1` filenames and function declarations unprefixed. PowerShell adds the prefix to exported command names at import time; do not copy it into source names.
 
 ## Parameters and contracts

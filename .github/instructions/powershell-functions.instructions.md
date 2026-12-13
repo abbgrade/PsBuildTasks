@@ -6,6 +6,7 @@ applyTo: "**/*.ps1, **/*.psm1"
 
 ## Function design
 
+- Keep each function in its own file; add a new function in a new file rather than adding it to an existing function file.
 - Prefer simple, direct functions and existing cmdlets over defensive checks or intermediate variables that are not required by the contract.
 - Before adding a command for configuration or management, check whether existing commands or documented manual configuration already meet the requirement; add a new public command only when it provides a needed capability.
 - Share genuinely common operations, but keep caller-specific policy in the caller when a generic helper would otherwise need modes or extra parameters solely to reconcile different contracts.
